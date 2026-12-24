@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="478 30 688 500" width="688" height="500" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="471 23 702 514" width="702" height="514" role="img" aria-labelledby="title desc"><clipPath id="cut"><path d="M486.4 23H1157.6L1173 38.400000000000006V521.6L1157.6 537H486.4L471 521.6V38.400000000000006z"/></clipPath><g clip-path="url(#cut)">
   <title id="title">ScanSeal results screen</title>
   <desc id="desc">ScanSeal poster showing the Midnight Blueprint Windows 11 desktop workbench: 30 open-source scanners, four phases, inspection seal release verdict, scanner coverage pills, prioritized fix spine, and docked remediation inspector running locally on Windows.</desc>
   <defs>
@@ -374,4 +374,5 @@
     <!-- Outer frame -->
     <rect x="0.5" y="0.5" width="1199" height="559" rx="15.5" fill="none" stroke="#1e2d4a"/>
   </g>
-</svg>
+<defs><linearGradient id="fr" x2="0" y2="1"><stop stop-color="#d5dce5"/><stop offset=".12" stop-color="#7d8794"/><stop offset=".55" stop-color="#4b535e"/><stop offset=".78" stop-color="#7a2a0c"/><stop offset=".92" stop-color="#f0560f"/><stop offset="1" stop-color="#ffb066"/></linearGradient></defs><path fill="url(#fr)" fill-rule="evenodd" d="M486.4 23H1157.6L1173 38.400000000000006V521.6L1157.6 537H486.4L471 521.6V38.400000000000006zM487.5 30L478 39.5V520.5L487.5 530H1156.5L1166 520.5V39.5L1156.5 30z"/><path fill="none" stroke="#fff" stroke-opacity=".22" stroke-width=".8" d="M487.5 30L478 39.5V520.5L487.5 530H1156.5L1166 520.5V39.5L1156.5 30z"/>
+</g></svg>

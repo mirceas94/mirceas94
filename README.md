@@ -1,9 +1,7 @@
 <a href="https://github.com/mirceas94/ScanSeal">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="I build tools that run on your own machine. Thirty security scanners merge into one ordered fix list." width="100%">
+    <source media="(max-width: 600px)" srcset="assets/forge-phone.svg">
+    <img src="assets/forge.svg" alt="I build tools that run on your own machine. Thirty security scanners merge into one ordered fix list." width="100%">
   </picture>
 </a>
 
@@ -25,10 +23,7 @@ Free and open source, for Windows 10 and 11. [Get started in 5 minutes](https://
 ## How I build
 
 <a href="https://straude.com/u/mirceas94">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://straude.com/api/card/mirceas94?theme=dark">
-    <img src="https://straude.com/api/card/mirceas94?theme=light" alt="Straude card for mirceas94" width="480" align="right">
-  </picture>
+  <img src="https://straude.com/api/card/mirceas94?theme=dark" alt="Straude card for mirceas94" width="480" align="right">
 </a>
 
 With AI coding tools, almost every day. I log the usage in public on [Straude](https://straude.com/u/mirceas94).
