@@ -11,7 +11,7 @@
 
 **Find security problems in your web apps and code before you release them.** ScanSeal runs 30 open-source scanners on your Windows PC, removes the duplicates and tells you what to fix first. No cloud, no telemetry.
 
-<a href="https://github.com/mirceas94/ScanSeal/releases/latest"><img src="assets/download.svg" alt="Download for Windows" height="44"></a>
+<a href="https://github.com/mirceas94/ScanSeal/releases/latest"><img src="assets/download.svg" alt="Download ScanSeal for Windows"></a>
 
 Free and open source, for Windows 10 and 11. [Get started in 5 minutes](https://github.com/mirceas94/ScanSeal#get-started-in-5-minutes) or [read the code](https://github.com/mirceas94/ScanSeal).
 
